@@ -55,6 +55,8 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 - _Recall_ how neural networks work using backpropagation
 
+- _Recall_ sigmoid nodes and join them up together to make a network
+
 - 🤔 ❓ will _one-hot_ encoding work? 
 
 - 🤔 all words will be equidistant from each other! _Aardvark_ is equidistant from _starship_ and _anemone_ 
@@ -78,6 +80,11 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 ![image](images/tokens_onehot_meaning.png)
 
+- use one ☝️ token/word/representation/embedding to predict the next word (this is supervised learning and is done using a neural network and backpropagation)
+
+- if you cannot predict the next word well enough, you change the representation/embedding and try again (backpropagation)
+
+- do this enough and the representations will encode _meaning_ (because meaning/context helps you predict better)
 
 [Link and segue between unsupervised learning and PCAs (see diagram on last page)](https://github.com/neelsoumya/public_teaching_unsupervised_learning/blob/main/pca_notes_advanced_2.pdf) and [polished diagram here](https://github.com/neelsoumya/public_teaching_unsupervised_learning/blob/main/PCA_advanced_lecture_notes_polished.pdf) and [notes here](materials/unsupervised_learning_and_llm_embeddings.md) and [diagram here](materials/unsupervised_learning_to_llm_embeddings.pdf)
 
