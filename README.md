@@ -61,6 +61,8 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 - [Scanned notes intro LLM](materials/scanned_notes_intro_LLM.pdf)
 
+- [Polished notes intro to LLM](materials/intro_LLM_notes_latex.pdf)
+
 - 🤔 ❓ will _one-hot_ encoding work? 
 
 - 🤔 all words will be equidistant from each other! _Aardvark_ is equidistant from _starship_ and _anemone_ 
