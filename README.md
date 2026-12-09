@@ -53,7 +53,9 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 [Why use `dimensionality reduction`](https://cambiotraining.github.io/ml-unsupervised/materials/walkthrough.html) using 📖 book example
 
-- _Recall_ how neural networks work using backpropagation
+- _Recall_ how neural networks work using [backpropagation](https://teaching-neural-network-animation.streamlit.app/)
+
+- _Recall_ neural networks [animation](https://ncase.me/neurons/)
 
 - _Recall_ sigmoid nodes and join them up together to make a network
 
