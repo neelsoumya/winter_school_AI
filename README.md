@@ -115,7 +115,7 @@ Diagrams below
 
 - Key 💡🔑🔐 idea: you can _attend_ to this token (*attention* is all you need)
 
-
+- activity on using LLM to find kitchen
 
 [🎮 🛠️Practical on absolute basic transformers](https://github.com/neelsoumya/winter_school_AI/blob/main/practicals/absolute_basic_transformers.ipynb)
 
