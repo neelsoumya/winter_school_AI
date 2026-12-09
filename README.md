@@ -59,6 +59,8 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 - _Recall_ sigmoid nodes and join them up together to make a network
 
+- [Scanned notes intro LLM](materials/scanned_notes_intro_LLM.pdf)
+
 - 🤔 ❓ will _one-hot_ encoding work? 
 
 - 🤔 all words will be equidistant from each other! _Aardvark_ is equidistant from _starship_ and _anemone_ 
