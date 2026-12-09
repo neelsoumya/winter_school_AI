@@ -53,6 +53,8 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 [Why use `dimensionality reduction`](https://cambiotraining.github.io/ml-unsupervised/materials/walkthrough.html) using 📖 book example
 
+- _Recall_ how neural networks work using backpropagation
+
 - 🤔 ❓ will _one-hot_ encoding work? 
 
 - 🤔 all words will be equidistant from each other! _Aardvark_ is equidistant from _starship_ and _anemone_ 
