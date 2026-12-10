@@ -94,6 +94,24 @@ Use Python to visualize and do [PCA using the `pca` package](https://cambiotrain
 
 _Concept_ 🧩 🚀💡🔑🔐  do this enough times and the representations will encode _meaning_ (because meaning/context helps you predict better)
 
+
+_Concept_ 🧩 🚀 Link to the [Bitter Lesson by Sutton](https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf)
+
+>The _Bitter Lesson_ is that if you give it enough data, computers can solve this task
+
+
+- The Bitter Lesson has profound implications for contemporary large language models (LLMs) and autonomous robotics. The remarkable capabilities of LLMs, emerging from large-scale pre-training on vast datasets and computational resources, suggest that sophisticated linguistic and reasoning behaviours may emerge without explicitly encoding the underlying structures of human cognition. 
+
+- Similarly, in robotics, the increasing use of large-scale learning, simulation, reinforcement learning and embodied interaction raises the possibility that general-purpose learning mechanisms may eventually outperform manually engineered representations of physical environments and human-designed control strategies. 
+
+- This leads to a more fundamental question about human intelligence. 
+
+> If machines can acquire competencies that surpass human capabilities in increasingly diverse domains, does this suggest that the cognitive abilities we traditionally considered uniquely human are less exceptional than we assumed? 
+
+> Perhaps human intelligence is not defined by an exclusive set of computational capabilities, but by the particular constraints, embodiment, social context and evolutionary history within which those capabilities developed. 
+
+
+
 [Link and segue between unsupervised learning and PCAs (see diagram on last page)](https://github.com/neelsoumya/public_teaching_unsupervised_learning/blob/main/pca_notes_advanced_2.pdf) and [polished diagram here](https://github.com/neelsoumya/public_teaching_unsupervised_learning/blob/main/PCA_advanced_lecture_notes_polished.pdf) and [notes here](materials/unsupervised_learning_and_llm_embeddings.md) and [diagram here](materials/unsupervised_learning_to_llm_embeddings.pdf)
 
 [🎥 Unsupervised learning is the first step towards LLMs: video by _3blue1brown_](https://www.youtube.com/watch?v=LPZh9BOjkQs)
